@@ -1,0 +1,43 @@
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+.cv {
+    width: 600px;
+    background: white;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+}
+
+.profile-pic {
+    width: 115px;
+    height: 115px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border-radius: 0%;
+    object-fit: cover;
+    border: 2px solid #333;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.role {
+    text-align: center;
+    color: gray;
+}
+
+h2 {
+    border-bottom: 2px solid #333;
+    padding-bottom: 5px;
+}
+
+ul {
+    margin-left: 20px;
+}
